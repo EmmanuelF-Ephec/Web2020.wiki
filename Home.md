@@ -83,7 +83,7 @@ Alors pourquoi Django et non Flask ? Alors certes, Flask est beaucoup plus libre
 Nous avons décidé de ne pas réaliser de diagramme de classe tout simplement car pour nous ce n'est pas réalisable dans le cadre de notre projet. En effet, les seuls structures que nous avons sont nos tables de bases de données et donc le diagramme relationnel de notre base de données est suffisant.
 
 ## R7 : Justification base de données
-
+Pour notre base de données nous avons choisi d'utiliser MySql. La première raison est que nous avons besoin d'une base de données relationnelle et donc ça élimine déjà des possibilités. Mais pourquoi MySql et pas une autre relationnelle? La raison est surtout que nous l'utilisons dans le cadre d'un autre cours et donc il était plus évident pour nous de s'orienter vers MySql. Après plusieurs recherches, nous nous sommes rendu compte que peut-être nous aurions pu utiliser MariaDB pour des raisons purement philosophiques. En effet, MariaDB est un fork de MySql et ils se sont séparés suite au rachat par Oracle. Contrairement à Oracle, MariaDB se veut opensource et veut promouvoir le développement communautaire.
 ## R8 : Diagramme base de données
 
 ![db diagramme](https://github.com/EmmanuelF-Ephec/Web2020/blob/master/Rapport/Images/db.png)
@@ -111,6 +111,9 @@ Pour tester notre API, nous avons utilisé Postman. En effet, Postman nous perme
 
   ### Tests unitaires
 Au niveau des tests unitaires nous avons implémentés du snapshot testing. Le but étant de vérifier que lorsque que quelque chose est modifié dans le code, notre page reste la même dans sa globalité. Voici un exemple de lancement de tests : 
+![test](https://github.com/EmmanuelF-Ephec/Web2020/blob/master/Rapport/Images/tests.png)
+et voici le résultat du test coverage : 
+![testcvr](https://github.com/EmmanuelF-Ephec/Web2020/blob/master/Rapport/Images/testcvrg.png)
 ## R14 : Sécurité
 ### Analyse de sécurité
 Au niveau de la sécurité nous devions faire attention à : 
