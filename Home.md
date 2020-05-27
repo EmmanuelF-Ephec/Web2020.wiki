@@ -44,3 +44,31 @@ Nous devons donc créer un site facile d’utilisation, intuitif et capable d’
 
 3. En tant qu’utilisateur de type manager, je veux pouvoir ajouter des utilisateurs afin d’ajouter tous les membres de mon équipe.
    * Pour pouvoir ajouter un utilisateur, l’utilisateur devra se rendre sur la page de gestion manage profiles _localhost:3000/ManageProfiles_ sur lequel il trouvera un bouton pour ajouter un utilisateur. 
+   * Une fois que l’utilisateur aura cliquer sur ce bouton, un formulaire apparaîtra pour qu’il crée un utilisateur :
+   ![addcrew](https://github.com/EmmanuelF-Ephec/Web2020/blob/master/Rapport/Images/adduser.png)
+   * L’utilisateur devra compléter les informations et ensuite cliquer le bouton envoyer.
+   * Lorsque l’utilisateur clique sur le bouton créer, une requête POST est effectuée à la base de donnée via l’url suivant : _locahost:8000/api/users_
+   * Une fois l’utilisateur créé, le formulaire disparaît et l’utilisateur est ajouté dans la liste.
+4. En tant qu’utilisateur de type manager, je veux pouvoir ajouter une annonce afin de la rendre visible par tout le monde.
+
+5. En tant qu’utilisateur, je veux pouvoir accéder aux horaires afin de les télécharger.
+
+6. En tant qu’utilisateur de type manager, je veux pouvoir ajouter un horaire afin de le rendre accessible à tout le monde.
+
+7. En tant qu’utilisateur, je veux pouvoir accéder à mon profil afin d’y consulter mes données personnelles.
+
+8. En tant qu’utilisateur, je veux pouvoir modifier mes informations personnelles afin d’y effectuer des changements si nécessaire.
+
+9. En tant qu’utilisateur, je veux pouvoir cliquer sur un bouton mot de passe oublié lors du login afin de réinitialiser mon mot de passe.
+
+10. En tant qu’utilisateur de type manager, je veux pouvoir supprimer des utilisateurs afin de faire des mise à jour de mon équipe.
+
+11. En tant qu’utilisateur, je veux pouvoir consulter le chat afin d’y lire les messages.
+
+12. En tant qu’utilisateur, je veux pouvoir poster un message dans le chat afin de discuter avec les autres membres.
+ 
+## R3 : Choix technologique Front-End
+### React
+
+## R4 : Choix technologique Back-End
+### Django
