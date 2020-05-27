@@ -90,7 +90,7 @@ Nous avons décidé de ne pas réaliser de diagramme de classe tout simplement c
 
 ## R9 : Documentation API Rest
 
-Vous trouvez notre API Rest à ce lien : [https://glenn.juliencoppin.be/api/swagger/](https://glenn.juliencoppin.be/api/swagger/)
+Vous trouverez notre API Rest à ce lien : [https://glenn.juliencoppin.be/api/swagger/](https://glenn.juliencoppin.be/api/swagger/)
 
 ## R10 : Manuel d'installation
 
