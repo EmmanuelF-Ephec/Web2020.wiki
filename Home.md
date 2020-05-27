@@ -69,10 +69,10 @@ Nous devons donc créer un site facile d’utilisation, intuitif et capable d’
 12. En tant qu’utilisateur, je veux pouvoir poster un message dans le chat afin de discuter avec les autres membres.
  
 ## R3 : Choix technologique Front-End
-### React
+  ### React
 
 ## R4 : Choix technologique Back-End
-### Django
+  ### Django
 En ce qui concerne les technologies niveau serveur nous allons utiliser Django combiné à python. Nous avons fait ce choix car nous pensons que Django est le framework qui a le plus grand avenir devant lui. Certes, beaucoup de site utilisent encore du PHP avec Symphony mais nous pensons que de plus en plus de développeurs vont se tourner vers Django.
 
 Alors pourquoi Django et non Flask ? Alors certes, Flask est beaucoup plus libre que Django mais Django offre plus de possibilités comme: un panneau administrateur, une interface de base de données, une architecture dossier pour notre application et  notre projet mais surtout un ORM. Les principales raisons de notre choix se sont portées tout d'abord sur l'ORM et Flask ne nous en offre pas un directement. Flask est plutôt conseillé dans le cas d’application utilisant une base de données non-relationnelle. Mais aussi, l'architecture de dossier que Django nous met à disposition est très intéressante.
@@ -84,4 +84,51 @@ Nous avons décidé de ne pas réaliser de diagramme de classe tout simplement c
 
 ## R7 : Justification base de données
 
+## R8 : Diagramme base de données
 
+![db diagramme](https://github.com/EmmanuelF-Ephec/Web2020/blob/master/Rapport/Images/db.png)
+
+## R9 : Documentation API Rest
+
+Vous trouvez notre API Rest à ce lien : [https://glenn.juliencoppin.be/api/swagger/](https://glenn.juliencoppin.be/api/swagger/)
+
+## R10 : Manuel d'installation
+
+
+## R11 : Liens du projet
+
+Lien vers notre site : [https://glenn.juliencoppin.be](https://glenn.juliencoppin.be) (Si vous voulez utiliser notre site, utilisez les identifiants suivants: 'g.crompton@students.ephec.be'  'Test1234=' )
+
+Lien vers notre Trello : [https://trello.com/b/PRFwLd1b/site-web](https://trello.com/b/PRFwLd1b/site-web)
+
+## R12 : Documents préparés pour les coaching
+
+Voici le document pdf qui reprend tous les documents que nous avons préparés pour chaque coaching : 
+
+## R13 : Testing
+  ### Test d'API
+
+  ### Tests unitaires
+
+## R14 : Sécurité
+  ### Analyse de sécurité
+
+  ### Sécurité mise en place
+
+## R15 : Mise en valeur
+
+## R16 : Références
+  ### Django
+  ### React
+  ### MySql
+
+## R17 : Interactions avec le client
+
+## R18 : Fonctionnement du groupe
+
+## R19 : Réalisation et conclusions personnelles
+  ### Damien
+
+  ### Emmanuel
+
+  ### Glenn
