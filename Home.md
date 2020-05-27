@@ -112,24 +112,46 @@ Pour tester notre API, nous avons utilisé Postman. En effet, Postman nous perme
   ### Tests unitaires
 Au niveau des tests unitaires nous avons implémentés du snapshot testing. Le but étant de vérifier que lorsque que quelque chose est modifié dans le code, notre page reste la même dans sa globalité. Voici un exemple de lancement de tests : 
 ## R14 : Sécurité
-  ### Analyse de sécurité
-
-  ### Sécurité mise en place
-
+### Analyse de sécurité
+Au niveau de la sécurité nous devions faire attention à : 
+* Restreindre l'accès à la base de donnée à des utilisateurs autorisés
+* Ne pas faire transiter les mots de passes en clair
+* Ne pas utiliser root pour se connecter à la base de données
+* Chiffrer les communication avec notre application
+### Sécurité mise en place
+* Mise en place d'https
+* Mise en place du système de token pour effectuer des requêtes à la base données
+* Hachage des mots de passes
+* Utilisateur de base donnée avec des droits restreints
 ## R15 : Mise en valeur
 
 ## R16 : Références
   ### Django
+* [https://www.djangoproject.com/start/](https://www.djangoproject.com/start/)
+* [https://www.django-rest-framework.org/api-guide/serializers/](https://www.django-rest-framework.org/api-guide/serializers/)
+* [https://www.django-rest-framework.org/tutorial/1-serialization/](https://www.django-rest-framework.org/tutorial/1-serialization/)
+* [https://makina-corpus.com/blog/metier/2015/django-rest-framework-les-serializer-et-les-exceptions-partie-1](https://makina-corpus.com/blog/metier/2015/django-rest-framework-les-serializer-et-les-exceptions-partie-1)
+* [https://www.youtube.com/watch?v=PFcnQbOfbUU&t=275s](https://www.youtube.com/watch?v=PFcnQbOfbUU&t=275s)
+* [https://medium.com/swlh/build-your-first-rest-api-with-django-rest-framework-e394e39a482c](https://medium.com/swlh/build-your-first-rest-api-with-django-rest-framework-e394e39a482c)
+* [https://medium.com/@9cv9official/understanding-models-views-and-serializers-in-django-f1bfc1bb94c5](https://medium.com/@9cv9official/understanding-models-views-and-serializers-in-django-f1bfc1bb94c5)
+* [https://medium.com/@9cv9official/understanding-models-views-and-serializers-in-django-f1bfc1bb94c5](https://medium.com/@9cv9official/understanding-models-views-and-serializers-in-django-f1bfc1bb94c5)
+* [https://medium.com/backticks-tildes/lets-build-an-api-with-django-rest-framework-32fcf40231e5](https://medium.com/backticks-tildes/lets-build-an-api-with-django-rest-framework-32fcf40231e5)
+* [https://docs.djangoproject.com/fr/3.0/ref/request-response/](https://docs.djangoproject.com/fr/3.0/ref/request-response/)
+* https://docs.djangoproject.com/fr/3.0/topics/http/views/
   ### React
   ### MySql
-
+* [https://www.youtube.com/watch?v=8gSjvehTqAk](https://www.youtube.com/watch?v=8gSjvehTqAk)
+* [https://stackoverflow.com/questions/51062920/pip-install-mysqlclient-error](https://stackoverflow.com/questions/51062920/pip-install-mysqlclient-error)
+* [https://chartio.com/resources/tutorials/how-to-grant-all-privileges-on-a-database-in-mysql/](https://chartio.com/resources/tutorials/how-to-grant-all-privileges-on-a-database-in-mysql/)
 ## R17 : Interactions avec le client
-
+Lors de notre première rencontre avec le client, nous avons discuté du but de l'application et ce dont elle devrait être capable de réaliser. Par la suite, nous avons à nouveau rencontré le client pour discuter de l'application que nous lui proposions de réaliser pour correspondre le mieux à ses attentes. Depuis ce jour, nous n'avons plus eu de contacts avec le client. Nous attendons la fin du confinement pour le rencontrer et lui faire essayer notre application.
 ## R18 : Fonctionnement du groupe
-
+Pour travailler sur ce projet, nous nous sommes réparti les tâches. Damien s'est plus concentré sur la partie back-end ainsi que les rapports et Emmanuel et Glenn se sont plus concentré sur la partie front-end. Tout d'abord, nous avons pas mal discuté sur l'aspect de l'application et à quoi elle devrait ressembler. Une fois cela fini, nous avons réalisé les user stories et de la nous les avons mise sur le trello. Une fois le trello réalisé, il nous suffisait de nous y rendre, voir les tâches qu'il restait à accomplir et les faire. Pour ce qui est du code, nous avons fortement utilisé git pour nous tenir à jour et transmettre notre code aux autres.
 ## R19 : Réalisation et conclusions personnelles
   ### Damien
+Dans ce projet j'ai réalisé une grande partie du back-end. En effet, je me suis occupé de la base de donnée, de la mise en lien de django avec notre base de données pour ce qui concerne l'api et les requêtes. Je me suis aussi occupé du testing de l'api ainsi que des rapports.
 
+A la fin de ce projet je me rends compte qu'en fait je ne connaissais pas tant de choses que cela sur les sites web. En effet, je me suis rendu compte que c'était bien plus que du simple html js et css. Je suis assez content de ce que j'ai pu apprendre ainsi que des techniques de collaboration utilisées. Je me suis aussi rendu compte que le développement web, n'était pas la chose que je préférais le plus dans l'informatique. Ce projet m'a demandé plus de temps au niveau des recherches effectuées plutôt que de temps de développement pur, j'ai trouvé cela un peu dommage...
   ### Emmanuel
 
   ### Glenn
