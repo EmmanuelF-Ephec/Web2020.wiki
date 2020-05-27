@@ -103,13 +103,14 @@ Lien vers notre Trello : [https://trello.com/b/PRFwLd1b/site-web](https://trello
 
 ## R12 : Documents préparés pour les coaching
 
-Voici le document pdf qui reprend tous les documents que nous avons préparés pour chaque coaching : 
+Voici le document pdf qui reprend tous les documents que nous avons préparés pour chaque coaching : [Préparation coachings](https://github.com/EmmanuelF-Ephec/Web2020/blob/master/Rapport/Préparation%20pour%20les%20coachings.pdf)
 
 ## R13 : Testing
   ### Test d'API
+Pour tester notre API, nous avons utilisé Postman. En effet, Postman nous permet de créer des collections dans lesquelles nous pouvons sauvegarder des requêtes munies de tests. Voici un exemple lorsque nous lançons notre collection de test: ![test postman](https://github.com/EmmanuelF-Ephec/Web2020/blob/master/Rapport/Images/Capture%20d’écran%202020-05-27%20à%2021.00.12.png)
 
   ### Tests unitaires
-
+Au niveau des tests unitaires nous avons implémentés du snapshot testing. Le but étant de vérifier que lorsque que quelque chose est modifié dans le code, notre page reste la même dans sa globalité. Voici un exemple de lancement de tests : 
 ## R14 : Sécurité
   ### Analyse de sécurité
 
