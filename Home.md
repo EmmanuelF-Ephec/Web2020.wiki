@@ -80,7 +80,7 @@ Alors pourquoi Django et non Flask ? Alors certes, Flask est beaucoup plus libre
 ## R5 : Architecture, fonctionnement du site et techniques de déploiement
 
 ## R6 : Diagrammes de classes
-Nous avons décidé de ne pas réaliser de diagramme de classe tout simplement car pour nous ce n'est pas réalisable dans le cadre de notre projet. En effet, les seuls structures que nous avons sont nos tables de bases de données et doc le diagramme relationnel de notre base de données est suffisant.
+Nous avons décidé de ne pas réaliser de diagramme de classe tout simplement car pour nous ce n'est pas réalisable dans le cadre de notre projet. En effet, les seuls structures que nous avons sont nos tables de bases de données et donc le diagramme relationnel de notre base de données est suffisant.
 
 ## R7 : Justification base de données
 
