@@ -155,6 +155,9 @@ Au niveau de la sécurité nous devions faire attention à :
 * Utilisateur de base donnée avec des droits restreints
 ## R15 : Mise en valeur
 
+Nous avons mis en place un système d'utilisateurs fonctionnel. Le site n'est pas accessible sans être connecté avec son propre token. 
+
+Nous avons aussi utilisé la librairie redux pour react. C'est une librairie pas facile à prendre en main mais qui s'avère très utile dans notre cas. Elle nous permet de vérifier si un utilisateur est toujours connecté au site Web et si pas, il est automatiquement redirigé. Redux nous permet aussi d'avoir accès à certaines variables dans toute notre application front-end. 
 ## R16 : Références
   ### Django
 * [https://www.djangoproject.com/start/](https://www.djangoproject.com/start/)
