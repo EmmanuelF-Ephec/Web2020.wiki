@@ -1,0 +1,45 @@
+# Projet McCrew
+## R1 : Description du projet
+### Introduction
+
+Dans le cadre du cours de développement orienté web, nous allons réaliser un site web qui répond aux besoins d’un client. Nous avons pensé à travailler avec l’équipe du McDonald’s de Nivelles, car la communication au sein de l’équipe n’est pas bonne. Les crew’s ne sont jamais mis au courant des nouveautés, mais aussi des changements. Il est aussi ennuyeux de voir quels sont les horaires de la semaine, car il faut se déplacer jusqu’au restaurant à chaque fois.
+
+***
+L’équipe a accepté de collaborer bénévolement dans le but de créer un site web interne à l’entreprise, pour aider la communication entre les travailleurs (ou Crew’s). 
+### Description globale
+Le site web aura différents comptes utilisateurs comprenant des comptes « Managers » et des comptes « Crew’s », ils auront différents droits au niveau du site web. Ces comptes seront tous créés par les managers pour empêcher quelqu’un qui ne travaille pas au McDonald’s de se créer un compte.
+
+Sur la première page se trouveront les annonces pour que les travailleurs ne les ratent pas en arrivant sur le site. La page sera composée de différentes annonces toutes faites par les managers, quand une annonce sera faite, un mail sera envoyé à tous les travailleurs pour qu’ils soient mis au courant des nouveautés. Les annonces seront utiles pour :
+* Annoncer le début des nouvelles campagnes (nouveaux burgers, frites, etc) 
+* Annoncer les changements de procédure au sein du McDonald’s 
+* ...
+
+Il y aura un onglet de champ de discussion qui sera ouvert à tous. Tout le monde pourra y discuter, y laisser un message mais aussi répondre aux messages fait par ses collègues.
+
+Le dernier onglet sera l’onglet des « horaires », il servira quant à lui aux managers pour mettre les horaires en ligne toutes les semaines une fois qu’ils sont prêts, et pour les crew’s à les télécharger et de pouvoir les avoir n’importe quand.
+
+Tous les membres de l’équipe seront évidements capables de gérer leur compte personnel, de changer leur mot de passe, de mettre à jour leur adresse mail, etc…
+
+Nous devons donc créer un site facile d’utilisation, intuitif et capable d’assurer une meilleure communication au sein du McDonald’s.
+
+## R2 : User Stories
+1. En tant qu’utilisateur, je veux pouvoir me connecter pour accéder au site.  
+   * L’utilisateur aura accès à un écran de login possédant deux champs de textes pour son email et son mot de passe ainsi qu’un bouton « se connecter » et « mot de passe oublié ».  Comme ceci :![ecran login 1](https://github.com/EmmanuelF-Ephec/Web2020/blob/master/Rapport/Images/login1.png)
+   * Lorsque l’utilisateur clique sur le bouton se connecter, l’application va vérifier en base de données si ses informations s’y trouvent et sont correctes. 
+   * Pour ce faire, il faut effectuer une requête de type _POST_ à l’url suivant :  _localhost:8000/api/token_
+   * Si les informations sont bonnes, l’utilisateur se connecte au site et accède directement à la page d'accueil suivante : _localhost:3000/home_ , sur laquelle se trouve aussi une barre de navigation.
+   * Si les informations ne sont pas correctes, l’utilisateur revient simplement sur une nouvelle page de login sur laquelle se trouve un message. Comme ceci :
+   
+   ![login failed](https://github.com/EmmanuelF-Ephec/Web2020/blob/master/Rapport/Images/login2.png)
+
+2. En tant qu’utilisateur, je veux pouvoir accéder à la page des annonces afin de les consulter.
+   * L’utilisateur pourra accéder à la page des annonces grâce à la barre de navigation qui l’emmènera à l’url suivant _localhost:3000/announcements_.
+   * Une fois sur la page des annonces, l’utilisateur aura une liste de toutes les annonces qui s’offrira à lui :
+   ![annonces](https://github.com/EmmanuelF-Ephec/Web2020/blob/master/Rapport/Images/annonce1.png) 
+   * Pour charger toutes les annonces, il faut effectuer une requête à la base de données : _GET localhost:8000/api/notice_.
+   * Pour pouvoir consulter une annonce, l’utilisateur n’aura qu’à cliquer dessus. Cela aura pour effet de l’emmener sur une page qui contient juste l’annonce en question, se trouvant à l’url suivant _localhost:3000/announcements/`#id`_
+   ![annonce](https://github.com/EmmanuelF-Ephec/Web2020/blob/master/Rapport/Images/annonce2.png)
+   * Pour charger l’annonce, il faut effectuer une requête à la base de donnée de la sorte : _GET localhost:8000/api/notice/`#id`_
+
+3. En tant qu’utilisateur de type manager, je veux pouvoir ajouter des utilisateurs afin d’ajouter tous les membres de mon équipe.
+   * Pour pouvoir ajouter un utilisateur, l’utilisateur devra se rendre sur la page de gestion manage profiles _localhost:3000/ManageProfiles_ sur lequel il trouvera un bouton pour ajouter un utilisateur. 
