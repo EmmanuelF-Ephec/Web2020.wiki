@@ -118,9 +118,9 @@ En Front-end
 
 Ouvrir un terminal dans la directory "fend"
 
-pip install(installer toutes les dépendances react)
+npm install(installer toutes les dépendances react)
 
-pip start(démarrer l'application react)
+npm start(démarrer l'application react)
 
 ## R11 : Liens du projet
 
@@ -190,5 +190,8 @@ Dans ce projet j'ai réalisé une grande partie du back-end. En effet, je me sui
 
 A la fin de ce projet je me rends compte qu'en fait je ne connaissais pas tant de choses que cela sur les sites web. En effet, je me suis rendu compte que c'était bien plus que du simple html js et css. Je suis assez content de ce que j'ai pu apprendre ainsi que des techniques de collaboration utilisées. Je me suis aussi rendu compte que le développement web, n'était pas la chose que je préférais le plus dans l'informatique. Ce projet m'a demandé plus de temps au niveau des recherches effectuées plutôt que de temps de développement pur, j'ai trouvé cela un peu dommage...
   ### Emmanuel
+Dans ce projet, j'ai réalisé en partie le front-end et la connexion entre celui-ci et le back-end. J'ai aussi appris comment utiliser les JWTokens pour notre site. 
+
+Ce projet m'aura pas mal appris sur le fonctionnement d'un site Web et de toute la partie cachée de l'iceberg (surtout la partie back-end dont je n'avais pas conscience). Encore besoin d'amélioration dans l'auto-apprentissage. Il y avait aussi une bonne communication dans notre groupe qui m' aidé à tenir le cap.
 
   ### Glenn
