@@ -105,13 +105,13 @@ Dans ce fichier ajouter tous les champs suivant:
 
 SECRET_KEY=UneSecretKey
 DEBUG=True
-DB_NAME= *******
+DB_NAME=
 B_HOST=127.0.0.1
 DB_PORT=3306
-DB_USER=******
-DB_PASSWORD=*******
+DB_USER=
+DB_PASSWORD= 
 
-Changer les endroits ou il y a des étoiles par vos coordonées
+Changer les endroits ou c'est vide par vos coordonées
 
 En back-end:
 
@@ -218,3 +218,8 @@ Dans ce projet, j'ai réalisé en partie le front-end et la connexion entre celu
 Ce projet m'aura pas mal appris sur le fonctionnement d'un site Web et de toute la partie cachée de l'iceberg (surtout la partie back-end dont je n'avais pas conscience). Encore besoin d'amélioration dans l'auto-apprentissage. Il y avait aussi une bonne communication dans notre groupe qui m' aidé à tenir le cap.
 
   ### Glenn
+Au cours du projet j'ai essayé d'etre un développeur full stack, mais je me suis retrouvé à travailler tout de même plus sur le front-end avec Emmanuel. Je n'ai absolument pas trouvé simple de commencer ce projet car même si nous avions déja fait du javascript, et du sql en cours, on avait jamais travaillé sur un site web en lui même pour mélanger le tout.
+
+Je ne savais pas par ou commencer et personnellement je trouvais que à ce niveau la nous n'avions pas beaucoup d'aide, je me rappelle que nous avons essayé de commencer par faire du back-end (avec notre coaching prototype qui arrivait a grand pas),en se disant que c'était le plus important, mais nous ne savions pas que on devait faire notre base de donnée. A plusieurs reprises nous nous sommes retrouvés à jeter à la poubelle des grandes parties de code parce que nous remarquions que il était inutilisable au plus nous apprennions les frameworks en eux même, parce que oui, même si on connaissait un peu le javascript, React n'a rien a voir et prend autant de temps à apprendre que un tout nouveau language. 
+
+Ce projet m'aura tout de même appris à travailler en équipe et m'aura aidé sur voir l'importance de la gestion du temps car j'avais très grandement sous estimé le temps que ça allait nous prendre. Il m'aura quand même permis de comprendre le fonctionnement d'un site web et surtout de savoir pour le prochaine que je vais developper, quels sont les choses importante auquelles penser au préalable.
