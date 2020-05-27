@@ -174,12 +174,15 @@ Au niveau de la sécurité nous devions faire attention à :
 * https://reactjs.org/docs/react-component.html
 * https://www.youtube.com/?hl=fr
 * https://jestjs.io/docs/en/getting-started
+
   ### MySql
 * [https://www.youtube.com/watch?v=8gSjvehTqAk](https://www.youtube.com/watch?v=8gSjvehTqAk)
 * [https://stackoverflow.com/questions/51062920/pip-install-mysqlclient-error](https://stackoverflow.com/questions/51062920/pip-install-mysqlclient-error)
 * [https://chartio.com/resources/tutorials/how-to-grant-all-privileges-on-a-database-in-mysql/](https://chartio.com/resources/tutorials/how-to-grant-all-privileges-on-a-database-in-mysql/)
 * https://learning.postman.com/docs/postman/api-documentation/documenting-your-api/
+* https://stackoverflow.com/
 
+Ceci ne sont que certains liens que nosu avons utilisé, mais nous en avons utilisé bien bien plus.
 ## R17 : Interactions avec le client
 Lors de notre première rencontre avec le client, nous avons discuté du but de l'application et ce dont elle devrait être capable de réaliser. Par la suite, nous avons à nouveau rencontré le client pour discuter de l'application que nous lui proposions de réaliser pour correspondre le mieux à ses attentes. Depuis ce jour, nous n'avons plus eu de contacts avec le client. Nous attendons la fin du confinement pour le rencontrer et lui faire essayer notre application.
 ## R18 : Fonctionnement du groupe
