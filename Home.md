@@ -1,4 +1,5 @@
 # Rapport groupe 17
+Réalisé par : CROMPTON Glenn, FOUREAU Emmanuel, DELESTIENNE Damien
 # Projet McCrew
 ## R1 : Description du projet
 ### Introduction
@@ -72,3 +73,15 @@ Nous devons donc créer un site facile d’utilisation, intuitif et capable d’
 
 ## R4 : Choix technologique Back-End
 ### Django
+En ce qui concerne les technologies niveau serveur nous allons utiliser Django combiné à python. Nous avons fait ce choix car nous pensons que Django est le framework qui a le plus grand avenir devant lui. Certes, beaucoup de site utilisent encore du PHP avec Symphony mais nous pensons que de plus en plus de développeurs vont se tourner vers Django.
+
+Alors pourquoi Django et non Flask ? Alors certes, Flask est beaucoup plus libre que Django mais Django offre plus de possibilités comme: un panneau administrateur, une interface de base de données, une architecture dossier pour notre application et  notre projet mais surtout un ORM. Les principales raisons de notre choix se sont portées tout d'abord sur l'ORM et Flask ne nous en offre pas un directement. Flask est plutôt conseillé dans le cas d’application utilisant une base de données non-relationnelle. Mais aussi, l'architecture de dossier que Django nous met à disposition est très intéressante.
+
+## R5 : Architecture, fonctionnement du site et techniques de déploiement
+
+## R6 : Diagrammes de classes
+Nous avons décidé de ne pas réaliser de diagramme de classe tout simplement car pour nous ce n'est pas réalisable dans le cadre de notre projet. En effet, les seuls structures que nous avons sont nos tables de bases de données et doc le diagramme relationnel de notre base de données est suffisant.
+
+## R7 : Justification base de données
+
+
