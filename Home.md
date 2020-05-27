@@ -70,6 +70,9 @@ Nous devons donc créer un site facile d’utilisation, intuitif et capable d’
  
 ## R3 : Choix technologique Front-End
   ### React
+En ce qui concerne, nous avons choisi React car elle est largement utilisé par d'autres applications et par manque de connaissances envers les autres frameworks, lors du choix de ceux-ci en début de projets. 
+
+Pour notre projet et nos besoins, react n'a pas été le meilleur choix car nous n'utilisons pas ses composants à leurs pleins potentiels. Vu que notre applications ne demande pas beaucoup d'éléments réutilisables et n'est pas une application Single-page, react ne rend pas la travail plus simple.
 
 ## R4 : Choix technologique Back-End
   ### Django
