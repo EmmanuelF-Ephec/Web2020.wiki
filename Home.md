@@ -99,10 +99,15 @@ Vous trouverez notre API Rest à ce lien : [https://glenn.juliencoppin.be/api/sw
 En back-end:
 
 Ouvrir un terminal dans la directory "back"
+
 python3 -m pip install --user virtualenv(installer environnement virtuel)
+
 python3 -m venv env(créer l'environnement virtuel)
+
 chmod u+x env/bin/activate
+
 source env/bin/activate(Activer l'environnement virtuel)
+
 pip install -r requirements.txt(installer toutes les dépendances nécessaires pour le fonctionnement du serveur Django)
 python manage.py migrate pour créer toutes les tables dans la base de données(besoin d'être créée avant la commande)
 python manage.py runserver(démarrer le serveur Django + connexion à la base de donnée)
