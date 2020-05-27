@@ -96,6 +96,23 @@ Pour notre base de données nous avons choisi d'utiliser MySql. La première rai
 Vous trouverez notre API Rest à ce lien : [https://glenn.juliencoppin.be/api/swagger/](https://glenn.juliencoppin.be/api/swagger/)
 
 ## R10 : Manuel d'installation
+
+Creer une base de données mysql avec un nom quelconque
+
+Aller dans le directory 'back' et créer un fichier que on nomme '.env'
+
+Dans ce fichier ajouter tous les champs suivant: 
+
+SECRET_KEY=UneSecretKey
+DEBUG=True
+DB_NAME= *******
+B_HOST=127.0.0.1
+DB_PORT=3306
+DB_USER=******
+DB_PASSWORD=*******
+
+Changer les endroits ou il y a des étoiles par vos coordonées
+
 En back-end:
 
 Ouvrir un terminal dans la directory "back"
@@ -116,7 +133,7 @@ python manage.py runserver(démarrer le serveur Django + connexion à la base de
 
 En Front-end
 
-Ouvrir un terminal dans la directory "fend"
+Ouvrir un nouveau terminal dans la directory "fend"
 
 npm install(installer toutes les dépendances react)
 
@@ -185,7 +202,7 @@ Nous avons aussi utilisé la librairie redux pour react. C'est une librairie pas
 * https://learning.postman.com/docs/postman/api-documentation/documenting-your-api/
 * https://stackoverflow.com/
 
-Ceci ne sont que certains liens que nosu avons utilisé, mais nous en avons utilisé bien bien plus.
+Ceci ne sont que certains liens que nous avons utilisé, mais nous en avons utilisé bien bien plus.
 ## R17 : Interactions avec le client
 Lors de notre première rencontre avec le client, nous avons discuté du but de l'application et ce dont elle devrait être capable de réaliser. Par la suite, nous avons à nouveau rencontré le client pour discuter de l'application que nous lui proposions de réaliser pour correspondre le mieux à ses attentes. Depuis ce jour, nous n'avons plus eu de contacts avec le client. Nous attendons la fin du confinement pour le rencontrer et lui faire essayer notre application.
 ## R18 : Fonctionnement du groupe
